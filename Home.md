@@ -3,10 +3,10 @@ Welcome to the launcher wiki!
 ![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/start.jpg)
 
 ## Modelling
-![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/modelling.jpg)
+![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/swarm-modelling.jpg)
 
 ## Simulation & Optimization
-![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/simulation-optimization-orchestrator.jpg)
+![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/simulation-optimization.jpg)
 
 ## Code Generation
 ![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/code-generation.jpg)
@@ -15,4 +15,4 @@ Welcome to the launcher wiki!
 ![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/ota-deployment.jpg)
 
 ## Monitoring & Command
-![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/monitoring.jpg)
+![](https://raw.githubusercontent.com/wiki/cpswarm/launcher/screenshots/monitoring-command.jpg)
