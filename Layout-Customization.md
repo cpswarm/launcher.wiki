@@ -1,5 +1,3 @@
-# Layout Customization
-
 This document explains how to configure the content for each tab. The project should be re-built after making the changes.
 
 ## Basic 
